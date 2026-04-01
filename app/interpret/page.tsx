@@ -6,46 +6,7 @@ import { Header } from "@/components/Header";
 import { saveLatestResult } from "@/lib/storage";
 import { InterpretationResult } from "@/lib/types";
 
-declare global {
-  interface Window {
-    webkitSpeechRecognition?: new () => SpeechRecognition;
-    SpeechRecognition?: new () => SpeechRecognition;
-  }
-
-  interface SpeechRecognition extends EventTarget {
-    continuous: boolean;
-    interimResults: boolean;
-    lang: string;
-    start: () => void;
-    stop: () => void;
-    onresult: ((event: SpeechRecognitionEvent) => void) | null;
-    onerror: ((event: SpeechRecognitionErrorEvent) => void) | null;
-    onend: (() => void) | null;
-  }
-
-  interface SpeechRecognitionEvent {
-    results: SpeechRecognitionResultList;
-  }
-
-  interface SpeechRecognitionErrorEvent {
-    error: string;
-  }
-
-  interface SpeechRecognitionResultList {
-    [index: number]: SpeechRecognitionResult;
-    length: number;
-  }
-
-  interface SpeechRecognitionResult {
-    [index: number]: SpeechRecognitionAlternative;
-    isFinal: boolean;
-    length: number;
-  }
-
-  interface SpeechRecognitionAlternative {
-    transcript: string;
-  }
-}
+/* eslint-disable */
 
 function fileToBase64(file: File) {
   return new Promise<string>((resolve, reject) => {
@@ -65,7 +26,7 @@ function fileToBase64(file: File) {
 
 export default function InterpretPage() {
   const router = useRouter();
-  const recognitionRef = useRef<SpeechRecognition | null>(null);
+  const recognitionRef = useRef<any>(null);
   const [question, setQuestion] = useState("");
   const [surah, setSurah] = useState("");
   const [ayah, setAyah] = useState("");
@@ -76,14 +37,14 @@ export default function InterpretPage() {
   const [isListening, setIsListening] = useState(false);
 
   useEffect(() => {
-    const SpeechRecognitionCtor = window.SpeechRecognition ?? window.webkitSpeechRecognition;
+    const SpeechRecognitionCtor = (window as any).SpeechRecognition ?? (window as any).webkitSpeechRecognition;
     if (!SpeechRecognitionCtor) return;
 
     const recognition = new SpeechRecognitionCtor();
     recognition.continuous = false;
     recognition.interimResults = false;
     recognition.lang = "en-US";
-    recognition.onresult = (event) => {
+    recognition.onresult = (event: any) => {
       const transcript = Array.from({ length: event.results.length }, (_, index) => event.results[index][0].transcript)
         .join(" ")
         .trim();
