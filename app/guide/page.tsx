@@ -7,42 +7,27 @@ import { StepIndicator } from "@/components/StepIndicator";
 
 const steps = [
   {
-    title: "Salawat",
-    arabic: "اللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
-    english: "Allahumma salli ala Muhammad wa aali Muhammad",
-  },
-  {
-    title: "Surah Ikhlas 3x",
+    title: "Surah Al-Ikhlas (3 times)",
     arabic: "قُلْ هُوَ ٱللَّهُ أَحَدٌ ٱللَّهُ ٱلصَّمَدُ لَمْ يَلِدْ وَلَمْ يُولَدْ وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌ",
     english:
-      "Say: He is Allah, the One. Allah, the Eternal Refuge. He neither begets nor is born. Nor is there to Him any equivalent.",
+      "Say: He is Allah, the One. Allah, the Eternal Refuge. He neither begets nor is born. Nor is there to Him any equivalent. — Recite 3 times.",
   },
   {
-    title: "Salawat Again 3x",
+    title: "Salawat (3 times)",
     arabic: "اللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
-    english: "Repeat the salawat three times with presence and calm.",
+    english: "Allahumma salli ala Muhammad wa aali Muhammad — Recite 3 times.",
   },
   {
-    title: "Dua #8",
+    title: "Dua for Istikhara",
     arabic:
-      "اَللّٰهُمَّ اِنِّيْ اَسْتَخِيْرُكَ بِعِلْمِكَ وَاَسْتَقْدِرُكَ بِقُدْرَتِكَ وَاَسْاَلُكَ مِنْ فَضْلِكَ الْعَظِيْمِ فَاِنَّكَ تَقْدِرُ وَلاَ اَقْدِرُ وَتَعْلَمُ وَلاَ اَعْلَمُ وَاَنْتَ عَلاَّمُ الْغُيُوْبِ اَللّٰهُمَّ اِنْ كُنْتَ تَعْلَمُ اَنَّ هٰذَا الْاَمْرَ خَيْرٌ لِّيْ فِيْ دِيْنِيْ وَمَعَاشِيْ وَعَاقِبَةِ اَمْرِيْ فَاقْدُرْهُ لِيْ وَيَسِّرْهُ لِيْ ثُمَّ بَارِكْ لِيْ فِيْهِ وَاِنْ كُنْتَ تَعْلَمُ اَنَّ هٰذَا الْاَمْرَ شَرٌّ لِّيْ فِيْ دِيْنِيْ وَمَعَاشِيْ وَعَاقِبَةِ اَمْرِيْ فَاصْرِفْهُ عَنِّيْ وَاصْرِفْنِيْ عَنْهُ وَاقْدُرْ لِيَ الْخَيْرَ حَيْثُ كَانَ ثُمَّ اَرْضِنِيْ بِهِ",
+      "اَللّٰهُمَّ اِنّى تَفَاْلْتُ بِكِتَابِكَ وَ تَوَكَّلْتُ عَلَيْكَ فَاَرِنِىْ مِنْ كِتَابِكَ مَا هُوَ مَكْتُوْبٌ مِنْ سِرِّكَ الْمَكْنُوْنِ فِىْ غَيْبِكَ",
     english:
-      "O Allah, I seek Your guidance by Your knowledge, and I seek ability by Your power, and I ask You from Your immense favor. For You are able and I am not, You know and I do not, and You are the Knower of the unseen. O Allah, if You know that this matter is good for me in my religion, my livelihood, and the outcome of my affairs, then decree it for me, make it easy for me, and bless it for me. And if You know that this matter is bad for me in my religion, my livelihood, and the outcome of my affairs, then turn it away from me and turn me away from it, and decree for me what is good wherever it may be, and make me content with it.",
-  },
-  {
-    title: "Final Salawat 3x",
-    arabic: "اللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
-    english: "Complete the prayer with salawat three times.",
+      "ALLAAHUMMA INNEE TAFAA-ALTU BIKITAABIKA WA TAWAKKALTU A'LAYKA FA-ARINEE MIN KITAABIKA MAA HUWA MAKTOOBUN MIN SIRRIKAL MAKANOONI FEE GHAYBIKA — O Allah, I seek good omen from Your Book and I rely upon You. So show me from Your Book what is written from Your hidden secret in Your unseen.",
   },
   {
     title: "Open the Quran",
     arabic: "",
-    english: "Now open your Quran to a random page with a composed heart.",
-  },
-  {
-    title: "Proceed to Interpretation",
-    arabic: "",
-    english: "When you have the page, continue to capture the first ayah at the top of the right-hand page.",
+    english: "Now open the Holy Quran to a random page. The first line of the right-hand page is your Istikhara.",
   },
 ];
 
